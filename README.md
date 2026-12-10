@@ -26,7 +26,7 @@ I design and build complete software systems, from the data model and APIs to th
 
 ## Certifications
 
-- **Microsoft Certified: Azure AI Engineer Associate**, June 2026
+- **[Microsoft Certified: Azure AI Engineer Associate](https://learn.microsoft.com/api/credentials/share/en-us/AbdullahAlMohammad-0782/7238778A807D442F?sharingId=D8B4E84B577EEEB0)**, June 2026
 
 ## Skills
 
