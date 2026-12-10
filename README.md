@@ -1,21 +1,32 @@
 # Abdullah Al Mohammad
 
-I build software from the data model to the user interface: backends in Kotlin, Java and Spring Boot, frontends in Vue and TypeScript, data tools in Python. Most of my work sits where software meets the built environment: building information models (BIM) and infrastructure.
+**Software Engineer | BIM, infrastructure and industrial software**
+
+I design and build complete software systems, from the data model and APIs to the user interface and its operation in the cloud. I work in client projects in construction, infrastructure and industry, often where 3D building models, technical rules and business processes meet.
+
+## Core competencies
+
+- **Full-stack development**: backends, web frontends and APIs built as one consistent system
+- **Software architecture**: modular systems with clear interfaces and maintainable code
+- **BIM and 3D**: IFC building models, 3D viewers in the browser, exchange of models and documents
+- **Cloud and DevOps**: containers, Kubernetes, infrastructure as code and automated deployments
 
 ## Experience
 
-Areas I have worked in, for clients in construction, infrastructure and industry:
+**Software Engineer, client projects in construction, infrastructure and industry**
 
-- **Building information modelling (BIM)**: 3D building models in the browser, model checks, and the exchange of models and documents between project partners
-- **Infrastructure and construction**: software for planning, scheduling and tendering of transport infrastructure
-- **Sustainability**: assessing the environmental impact of building materials and construction bids
-- **Industrial products**: guiding customers to the right product and showing it in 3D
-- **Web platforms**: websites and portals for organisations, from content management to operation
-- **Cloud and operations**: containers, Kubernetes, infrastructure as code and automated deployments
+- Built web applications that show 3D building models in the browser, check them and exchange them together with documents between project partners
+- Developed software for planning and scheduling infrastructure construction, including the detection of clashes between construction phases
+- Built a tool that assesses the environmental impact of building materials and construction bids
+- Created product finders that guide customers to the right industrial product and show it in 3D
+- Developed websites and portals for organisations on a headless CMS, including their operation on Kubernetes
+- Worked on cloud infrastructure with Kubernetes, infrastructure as code and automated GitOps deployments
 
-## Tools
+## Skills
 
-- **Languages**: Kotlin, Java, TypeScript, Python
-- **Backend**: Spring Boot, PostgreSQL, Keycloak
-- **Frontend**: Vue, React, htmx, three.js, xeokit
-- **Operations**: Docker, Kubernetes, Helm, Argo CD, Terraform, Azure
+| Area | Technologies |
+|---|---|
+| Languages | Kotlin, Java, TypeScript, Python |
+| Backend | Spring Boot, PostgreSQL, Keycloak |
+| Frontend | Vue, React, htmx, three.js, xeokit |
+| Operations | Docker, Kubernetes, Helm, Argo CD, Terraform, Azure |
