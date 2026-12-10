@@ -2,13 +2,14 @@
 
 **Software Engineer | Software architecture, system design and data**
 
-I design and build complete software systems, from the data model and APIs to the user interface and its operation in the cloud. What I enjoy most is the architecture: finding the right structure for a system, drawing clear boundaries between its parts and designing how data flows through it. I work in client and research projects in construction, infrastructure and industry, often where 3D building models, sensor data and technical rules meet. More and more of this work includes AI: assistants that answer from documents and application data, and language models that read values from documents.
+I build software for construction, infrastructure and industry, in client and research projects. What I enjoy most is software architecture: giving a system a clear structure and designing how its data flows. More and more of my work includes AI, both in the products I build and in the way I build them.
 
 ## Core competencies
 
 - **Software architecture and system design**: modular systems with clear boundaries and interfaces, and decisions that stay maintainable as a system grows
 - **Data**: data models, bringing together data from different sources, and turning it into results people can check and trust
 - **AI in applications**: retrieval-augmented generation (RAG), tool access for language models through MCP, document extraction, and testing prompts and knowledge bases with domain experts
+- **AI-assisted development**: working with AI coding agents from plan to review, with tests and code review keeping the quality high
 - **Full-stack development**: backends, web frontends and APIs built as one consistent system
 - **BIM and 3D**: IFC building models, 3D viewers in the browser, exchange of models and documents
 - **Cloud and DevOps**: containers, Kubernetes, infrastructure as code and automated deployments
