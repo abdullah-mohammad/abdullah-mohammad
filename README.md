@@ -8,15 +8,16 @@ Umfeld joins tables and enriches every row with what surrounds it: climate, traf
 
 Python, DuckDB, FastAPI, Preact, Leaflet, Keycloak, Docker, Helm
 
-## Work
+## Experience
 
-Client projects, described without naming the clients.
+Areas I have worked in, for clients in construction, infrastructure and industry:
 
-- **Sustainability scoring for road construction tenders.** Rates bids on ecological, social and economic criteria, based on environmental product declarations (EPD). Java, Spring Boot, Thymeleaf, htmx, PostgreSQL.
-- **BIM viewer and API for infrastructure projects.** A 3D viewer for IFC models in the browser, a REST API behind it, and a prototype that finds clashes between construction schedules over time (4D). Vue, TypeScript, xeokit, Kotlin, Spring Boot.
-- **Information containers for construction projects.** A server and libraries that create, validate and exchange ICDD containers (ISO 21597), which link models, documents and data. Kotlin, Java, Vue.
-- **Product finder for an industrial manufacturer.** Guided questions lead specialist planners to the right product, plus an interactive 3D prototype of the same flow. Kotlin, Spring Boot, htmx, three.js, React.
-- **Content platforms.** Websites and services on a headless CMS (Bloomreach), run on Kubernetes with GitOps. Java, Kotlin, TypeScript, Argo CD.
+- **Building information modelling (BIM)**: 3D building models in the browser, model checks, and the exchange of models and documents between project partners
+- **Infrastructure and construction**: software for planning, scheduling and tendering of transport infrastructure
+- **Sustainability**: assessing the environmental impact of building materials and construction bids
+- **Industrial products**: guiding customers to the right product and showing it in 3D
+- **Web platforms**: websites and portals for organisations, from content management to operation
+- **Cloud and operations**: containers, Kubernetes, infrastructure as code and automated deployments
 
 ## Tools
 
