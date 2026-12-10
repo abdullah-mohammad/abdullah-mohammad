@@ -2,12 +2,6 @@
 
 I build software from the data model to the user interface: backends in Kotlin, Java and Spring Boot, frontends in Vue and TypeScript, data tools in Python. Most of my work sits where software meets the built environment: building information models (BIM), infrastructure and open geodata.
 
-## Umfeld
-
-Umfeld joins tables and enriches every row with what surrounds it: climate, traffic, water levels and geodata from open sources such as the German Weather Service (DWD) and federal traffic counts. Each run ends with a report on match rates, station distances and data coverage, so every result can be checked. The code is not public yet.
-
-Python, DuckDB, FastAPI, Preact, Leaflet, Keycloak, Docker, Helm
-
 ## Experience
 
 Areas I have worked in, for clients in construction, infrastructure and industry:
