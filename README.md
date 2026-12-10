@@ -1,6 +1,6 @@
 # Abdullah Al Mohammad
 
-I build software from the data model to the user interface: backends in Kotlin, Java and Spring Boot, frontends in Vue and TypeScript, data tools in Python. Most of my work sits where software meets the built environment: building information models (BIM), infrastructure and open geodata.
+I build software from the data model to the user interface: backends in Kotlin, Java and Spring Boot, frontends in Vue and TypeScript, data tools in Python. Most of my work sits where software meets the built environment: building information models (BIM) and infrastructure.
 
 ## Experience
 
@@ -16,6 +16,6 @@ Areas I have worked in, for clients in construction, infrastructure and industry
 ## Tools
 
 - **Languages**: Kotlin, Java, TypeScript, Python
-- **Backend**: Spring Boot, FastAPI, PostgreSQL, DuckDB, Keycloak
+- **Backend**: Spring Boot, PostgreSQL, Keycloak
 - **Frontend**: Vue, React, htmx, three.js, xeokit
 - **Operations**: Docker, Kubernetes, Helm, Argo CD, Terraform, Azure
