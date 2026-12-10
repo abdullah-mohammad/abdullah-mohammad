@@ -26,9 +26,7 @@ I design and build complete software systems, from the data model and APIs to th
 
 ## Certifications
 
-<a href="https://learn.microsoft.com/api/credentials/share/en-us/AbdullahAlMohammad-0782/7238778A807D442F?sharingId=D8B4E84B577EEEB0"><img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" alt="Microsoft Certified Associate badge" width="110"></a>
-
-**[Microsoft Certified: Azure AI Engineer Associate](https://learn.microsoft.com/api/credentials/share/en-us/AbdullahAlMohammad-0782/7238778A807D442F?sharingId=D8B4E84B577EEEB0)**, June 2026
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/AbdullahAlMohammad-0782/7238778A807D442F?sharingId=D8B4E84B577EEEB0"><img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" alt="Microsoft Certified Associate badge" width="44" align="middle"></a>&nbsp;&nbsp;**[Microsoft Certified: Azure AI Engineer Associate](https://learn.microsoft.com/api/credentials/share/en-us/AbdullahAlMohammad-0782/7238778A807D442F?sharingId=D8B4E84B577EEEB0)**, June 2026
 
 ## Skills
 
