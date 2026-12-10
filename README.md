@@ -24,6 +24,10 @@ I design and build complete software systems, from the data model and APIs to th
 - Worked in publicly funded research projects with universities and industry partners, turning research ideas into prototypes that partners could test and use
 - Implemented open standards for construction and sensor data, such as ISO 21597 and OGC SensorThings
 
+## Certifications
+
+- **Microsoft Certified: Azure AI Engineer Associate**, June 2026
+
 ## Skills
 
 | Area | Technologies |
