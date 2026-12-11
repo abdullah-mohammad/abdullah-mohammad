@@ -23,7 +23,7 @@ I build software for construction, infrastructure and industry, in client and re
 - Built a tool that assesses the environmental impact of building materials and construction bids, including AI-generated improvement recommendations and the extraction of values from PDF test reports with a language model hosted in the EU
 - Contributed to an AI assistant that answers from knowledge bases and application data through MCP tools, shows each user only what they are allowed to see, and was tuned in a structured evaluation with domain experts
 - Created interactive 3D applications: product finders that guide customers to the right industrial product, and a web platform for augmented reality with talking avatars and AI-generated speech
-- Developed websites and portals on a headless CMS and ran them on Kubernetes, with infrastructure as code and automated GitOps deployments
+- Ran applications on Kubernetes, with infrastructure as code and automated GitOps deployments
 - Worked in publicly funded research projects with universities and industry partners, turning research ideas into prototypes and implementing open standards such as ISO 21597 and OGC SensorThings
 
 ## Certifications
